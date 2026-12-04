@@ -220,6 +220,14 @@ Requires:       ilia
 %description -n i3xrocks-app-launcher
 An i3xrocks widget to open app launcher dialog.
 
+%package -n i3xrocks-tailscale
+Summary:        Indicator to show tailscale IP.
+Requires:       regolith-i3xrocks-config
+Recommends:     tailscale
+
+%description -n i3xrocks-tailscale
+An i3xrocks indicator for showing the current tailscale IP.
+
 %package -n i3xrocks-updates
 Summary:        Indicator for available updates
 Requires:       regolith-i3xrocks-config
@@ -338,6 +346,10 @@ make -f fedora/Makefile check
 %files -n i3xrocks-app-launcher
 /usr/share/i3xrocks/conf.d/20_app-launcher
 /usr/share/i3xrocks/scripts/app-launcher
+
+%files -n i3xrocks-tailscale
+/usr/share/i3xrocks/conf.d/40_tailscale
+/usr/share/i3xrocks/scripts/tailscale
 
 %files -n i3xrocks-updates
 /usr/share/i3xrocks/conf.d/80_updates
