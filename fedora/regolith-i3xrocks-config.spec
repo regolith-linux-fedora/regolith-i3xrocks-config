@@ -16,6 +16,7 @@ BuildRequires:  perl(Getopt::Long)
 BuildRequires:  python3
 BuildRequires:  bc
 BuildRequires:  nmap-ncat
+BuildRequires:  procps-ng
 BuildRequires:  perl-generators
 BuildRequires:  dbus-daemon
 BuildRequires:  glib2
